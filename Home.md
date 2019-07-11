@@ -1,1 +1,5 @@
-Welcome to the recipe-manager wiki!
+Welcome to the Recipe Manager wiki!
+
+### Where to start:
+
+* [Get familiar with the API](../API-documentation)
