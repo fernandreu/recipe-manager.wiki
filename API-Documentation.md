@@ -1,5 +1,8 @@
 This page describes all available endpoints for the REST API powering up the recipe manager tool.
 
+The REST API is available at:
+https://recipemanager.azurewebsites.net
+
 ## Search queries for recipes
 
 Searching recipes that fulfill some criteria is done in the `GET /recipes` endpoint, using the `search` query parameter.
