@@ -1,7 +1,7 @@
 This page describes all available endpoints for the REST API powering up the recipe manager tool.
 
 The REST API is available at:
-https://recipemanager.azurewebsites.net
+https://fernandreu.ddns.net:5001
 
 ## Search queries for recipes
 
